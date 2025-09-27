@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Connexion</title>
+</head>
+<body>
+<form th:action="@{/login}" method="post">
+    <input type="text" name="username" placeholder="Nom d'utilisateur" />
+    <input type="password" name="password" placeholder="Mot de passe" />
+    <button type="submit">Se connecter</button>
+</form>
+</body>
+</html>
